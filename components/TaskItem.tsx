@@ -10,9 +10,9 @@ import {
 import type { TaskPriority } from "@/schemas/taskSchema";
 
 const PRIORITY_BADGE_STYLES: Record<TaskPriority, string> = {
-  Low: "border-emerald-500/30 bg-emerald-500/10 text-emerald-300",
-  Medium: "border-amber-500/30 bg-amber-500/10 text-amber-300",
-  High: "border-rose-500/30 bg-rose-500/10 text-rose-300",
+  low: "border-emerald-500/30 bg-emerald-500/10 text-emerald-300",
+  medium: "border-amber-500/30 bg-amber-500/10 text-amber-300",
+  high: "border-rose-500/30 bg-rose-500/10 text-rose-300",
 };
 
 interface TaskItemProps {

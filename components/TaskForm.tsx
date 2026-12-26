@@ -77,7 +77,7 @@ export function TaskForm() {
           >
             {TASK_PRIORITIES.map((priority) => (
               <option key={priority} value={priority}>
-                {priority}
+                {priority.charAt(0).toUpperCase() + priority.slice(1)}
               </option>
             ))}
           </select>
